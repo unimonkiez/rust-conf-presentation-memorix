@@ -1,0 +1,103 @@
+{
+  "hash": "f74c6f28",
+  "configHash": "1d331f1e",
+  "lockfileHash": "e3b0c442",
+  "browserHash": "88991935",
+  "optimized": {
+    "@slidev/cli > @slidev/client > @typescript/ata": {
+      "src": "../../node_modules/.deno/@typescript+ata@0.9.8/node_modules/@typescript/ata/dist/index.js",
+      "file": "@slidev_cli___@slidev_client___@typescript_ata.js",
+      "fileHash": "6cf1c33b",
+      "needsInterop": false
+    },
+    "@slidev/cli > @slidev/client > file-saver": {
+      "src": "../../node_modules/.deno/file-saver@2.0.5/node_modules/file-saver/dist/FileSaver.min.js",
+      "file": "@slidev_cli___@slidev_client___file-saver.js",
+      "fileHash": "a09d976d",
+      "needsInterop": true
+    },
+    "@slidev/cli > @slidev/client > lz-string": {
+      "src": "../../node_modules/.deno/lz-string@1.5.0/node_modules/lz-string/libs/lz-string.js",
+      "file": "@slidev_cli___@slidev_client___lz-string.js",
+      "fileHash": "e80a4940",
+      "needsInterop": true
+    },
+    "@slidev/cli > @slidev/client > prettier": {
+      "src": "../../node_modules/.deno/prettier@3.6.2/node_modules/prettier/standalone.mjs",
+      "file": "@slidev_cli___@slidev_client___prettier.js",
+      "fileHash": "41505604",
+      "needsInterop": false
+    },
+    "@slidev/cli > @slidev/client > recordrtc": {
+      "src": "../../node_modules/.deno/recordrtc@5.6.2/node_modules/recordrtc/RecordRTC.js",
+      "file": "@slidev_cli___@slidev_client___recordrtc.js",
+      "fileHash": "f013efbe",
+      "needsInterop": true
+    },
+    "@slidev/cli > @slidev/client > typescript": {
+      "src": "../../node_modules/.deno/typescript@5.6.3/node_modules/typescript/lib/typescript.js",
+      "file": "@slidev_cli___@slidev_client___typescript.js",
+      "fileHash": "498dd89d",
+      "needsInterop": true
+    },
+    "@slidev/cli > @slidev/client > yaml": {
+      "src": "../../node_modules/.deno/yaml@2.8.1/node_modules/yaml/browser/index.js",
+      "file": "@slidev_cli___@slidev_client___yaml.js",
+      "fileHash": "f1628087",
+      "needsInterop": false
+    },
+    "@slidev/cli > @slidev/client > html-to-image": {
+      "src": "../../node_modules/.deno/html-to-image@1.11.13/node_modules/html-to-image/es/index.js",
+      "file": "@slidev_cli___@slidev_client___html-to-image.js",
+      "fileHash": "0ad1936a",
+      "needsInterop": false
+    },
+    "file-saver": {
+      "src": "../../node_modules/.deno/file-saver@2.0.5/node_modules/file-saver/dist/FileSaver.min.js",
+      "file": "file-saver.js",
+      "fileHash": "8b866e19",
+      "needsInterop": true
+    },
+    "html-to-image": {
+      "src": "../../node_modules/.deno/html-to-image@1.11.13/node_modules/html-to-image/es/index.js",
+      "file": "html-to-image.js",
+      "fileHash": "329fe50d",
+      "needsInterop": false
+    },
+    "nanotar": {
+      "src": "../../node_modules/.deno/nanotar@0.1.1/node_modules/nanotar/dist/index.mjs",
+      "file": "nanotar.js",
+      "fileHash": "8566c716",
+      "needsInterop": false
+    },
+    "pptxgenjs": {
+      "src": "../../node_modules/.deno/pptxgenjs@3.12.0/node_modules/pptxgenjs/dist/pptxgen.es.js",
+      "file": "pptxgenjs.js",
+      "fileHash": "1d78fd94",
+      "needsInterop": false
+    },
+    "recordrtc": {
+      "src": "../../node_modules/.deno/recordrtc@5.6.2/node_modules/recordrtc/RecordRTC.js",
+      "file": "recordrtc.js",
+      "fileHash": "f5f33657",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-MBWHTR5G": {
+      "file": "chunk-MBWHTR5G.js"
+    },
+    "chunk-Z2FYI34D": {
+      "file": "chunk-Z2FYI34D.js"
+    },
+    "chunk-IVP26VTC": {
+      "file": "chunk-IVP26VTC.js"
+    },
+    "chunk-UF5JBYPR": {
+      "file": "chunk-UF5JBYPR.js"
+    },
+    "chunk-2TUXWMP5": {
+      "file": "chunk-2TUXWMP5.js"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+    "nodeModulesDir": "auto",
+    "imports": {
+        "@iconify-json/carbon": "npm:@iconify-json/carbon@^1.2.14",
+        "@iconify-json/logos": "npm:@iconify-json/logos@latest",
+        "@iconify-json/la": "npm:@iconify-json/la@latest",
+        "@iconify-json/ph": "npm:@iconify-json/ph@^1.2.2",
+        "@iconify-json/simple-icons": "npm:@iconify-json/simple-icons@latest",
+
+        "@slidev/cli": "npm:@slidev/cli@^0.50.0-beta.5",
+        "@slidev/theme-default": "npm:@slidev/theme-default@latest",
+        "@slidev/theme-seriph": "npm:@slidev/theme-seriph@latest",
+        "@slidev/theme-penguin": "npm:slidev-theme-penguin",
+        
+        "unplugin-icons": "npm:unplugin-icons@^22.5.0",
+        "vite": "npm:vite@^7.1.11",
+        "vite-svg-loader": "npm:vite-svg-loader@^5.1.0",
+        "vue": "npm:vue@^3.5.12"
+    }
+}
